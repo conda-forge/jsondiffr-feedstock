@@ -11,7 +11,7 @@ source:
   sha256: d125d3e4fef8e722993e516383bbdafc658f66f1b2c4c42f2d98c71a0b5a0af7
 
 build:
-  number: 0
+  number: 1
   script:
     - if: win
       then:
