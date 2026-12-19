@@ -30,7 +30,7 @@ requirements:
     - ${{ compiler('rust') }}
     - cargo-bundle-licenses
   host:
-    - python ${{ python_min }}.*
+    - python
     - pip
     - maturin >=1.5,<2.0
   run:
